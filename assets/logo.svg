@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 200" role="img" aria-label="Digital Duct Tape Computer Repair">
+  <defs>
+    <linearGradient id="tape-silver" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#E8EAEC"/>
+      <stop offset="35%" stop-color="#C8CDD2"/>
+      <stop offset="50%" stop-color="#B8BCC1"/>
+      <stop offset="65%" stop-color="#A2A7AD"/>
+      <stop offset="100%" stop-color="#7E848A"/>
+    </linearGradient>
+    <linearGradient id="tape-highlight" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="tape-shadow" x="-10%" y="-10%" width="120%" height="140%">
+      <feDropShadow dx="0" dy="3" stdDeviation="3" flood-color="#000" flood-opacity="0.25"/>
+    </filter>
+    <pattern id="tape-fibers" x="0" y="0" width="3" height="100" patternUnits="userSpaceOnUse">
+      <rect width="3" height="100" fill="transparent"/>
+      <line x1="1.5" y1="0" x2="1.5" y2="100" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="0.5"/>
+    </pattern>
+  </defs>
+
+  <!-- Tilted tape strip -->
+  <g transform="rotate(-3 300 100)" filter="url(#tape-shadow)">
+    <!-- Main tape body with jagged torn ends -->
+    <path d="M 30 40
+             L 570 35
+             L 575 50
+             L 568 65
+             L 578 80
+             L 570 95
+             L 575 110
+             L 568 125
+             L 575 140
+             L 568 155
+             L 25 160
+             L 30 145
+             L 22 130
+             L 30 115
+             L 22 100
+             L 30 85
+             L 22 70
+             L 30 55
+             Z"
+          fill="url(#tape-silver)"
+          stroke="#5A6066"
+          stroke-width="1.5"/>
+
+    <!-- Subtle weave pattern overlay -->
+    <path d="M 30 40
+             L 570 35
+             L 575 50
+             L 568 65
+             L 578 80
+             L 570 95
+             L 575 110
+             L 568 125
+             L 575 140
+             L 568 155
+             L 25 160
+             L 30 145
+             L 22 130
+             L 30 115
+             L 22 100
+             L 30 85
+             L 22 70
+             L 30 55
+             Z"
+          fill="url(#tape-fibers)"/>
+
+    <!-- Top highlight -->
+    <path d="M 30 40
+             L 570 35
+             L 575 50
+             L 30 55
+             Z"
+          fill="url(#tape-highlight)"/>
+  </g>
+
+  <!-- Wordmark text -->
+  <g transform="rotate(-3 300 100)">
+    <text x="300" y="92"
+          text-anchor="middle"
+          font-family="'Helvetica Neue', Arial, sans-serif"
+          font-weight="900"
+          font-size="44"
+          letter-spacing="3"
+          fill="#1A1A1A">DIGITAL DUCT TAPE</text>
+    <text x="300" y="128"
+          text-anchor="middle"
+          font-family="'Helvetica Neue', Arial, sans-serif"
+          font-weight="600"
+          font-size="18"
+          letter-spacing="6"
+          fill="#4A4F55">COMPUTER REPAIR</text>
+  </g>
+</svg>
